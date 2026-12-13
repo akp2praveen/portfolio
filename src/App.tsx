@@ -96,7 +96,7 @@ function App() {
             <p className="hero-greeting">Hello, I'm</p>
             <h1>Praveen <span>K.</span></h1>
             <h2>Building reliable software<br /><span className="gradient-text">from APIs to applications.</span></h2>
-            <p className="hero-description">Software Engineer at HCLTech with hands-on experience in Java, Spring Boot, REST APIs and enterprise application modernization. I build backend services, work across system integrations and develop full-stack applications, with a strong interest in clean code, dependable systems and continuous learning.</p>
+            <p className="hero-description">Software Engineer at HCLTech with 2+ years of professional IT experience in Java, Spring Boot, REST APIs and enterprise application modernization. I build backend services, work across system integrations and develop full-stack applications, with a strong interest in clean code, dependable systems and continuous learning.</p>
             <div className="hero-actions">
               <a className="button button-primary" href="#projects">View selected work <ArrowUpRight size={17} /></a>
               <a className="button button-quiet" href="/PRAVEEN%20K_resume.pdf" target="_blank" rel="noreferrer"><Download size={17} /> View resume</a>
@@ -118,14 +118,13 @@ function App() {
         <section className="section-wrap section-block" id="about">
           <SectionHeading label="A LITTLE ABOUT ME" title="Engineering with purpose." />
           <div className="about-grid">
-            <div className="about-photo"><img src="/about-img.jpg" alt="Praveen K" /></div>
             <div className="about-copy">
-              <p className="lead">I’m a Software Engineer focused on building backend services, modernizing APIs and developing practical web applications.</p>
+              <p className="lead">I’m a Software Engineer with 2+ years of professional IT experience, focused on building backend services, modernizing APIs and developing practical web applications.</p>
               <p>At HCLTech, I contribute to enterprise Java application development and maintenance, SOAP-to-REST migration activities, Java and Spring Boot upgrades, security remediation and API integration testing. This experience has helped me understand how to improve existing systems while maintaining reliability and quality.</p>
               <p>Outside my professional role, I independently develop full-stack applications using React, TypeScript, Java, Spring Boot and MySQL. I hold a degree in Computer Science from Vels University and continue to expand my skills in cloud computing, AI and frontend engineering.</p>
               <div className="about-facts">
                 <div><MapPin size={17} /><span>Chennai, India</span></div>
-                <div><BriefcaseBusiness size={17} /><span>Software Engineer · HCLTech</span></div>
+                <div><BriefcaseBusiness size={17} /><span>2+ Years IT Experience · HCLTech</span></div>
               </div>
             </div>
           </div>

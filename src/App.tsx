@@ -1,8 +1,8 @@
 import { useState } from "react";
 import {
-  ArrowDown, ArrowUpRight, BriefcaseBusiness, Check, Code2, Download,
-  ExternalLink, Github, Linkedin, Mail, Menu, Server, X, MapPin,
-  Database, Cloud, Layers3, ShieldCheck, Workflow
+  ArrowUpRight, BriefcaseBusiness, Check, Code2, Download, Github,
+  Linkedin, Mail, Menu, Server, X, MapPin, Database, Cloud, Layers3,
+  ShieldCheck, Workflow, Brain, Atom
 } from "lucide-react";
 
 const skills = [
@@ -19,40 +19,55 @@ const projects = [
     number: "01",
     name: "Sivam Groups",
     type: "Full-stack e-commerce platform",
-    description: "A construction-materials commerce platform with customer shopping flows and an administration portal. Built with a React and TypeScript frontend and a Spring Boot backend.",
+    description: "A full-stack e-commerce platform designed for a construction-materials business. The application brings product discovery, customer purchasing journeys and day-to-day administration into one system.",
     stack: ["React", "TypeScript", "Java", "Spring Boot", "MySQL", "JWT", "Flyway"],
-    highlights: ["Customer authentication and role-based access", "Product, category and inventory management", "Cart, checkout and order workflows", "Reviews, enquiries and shipment updates"],
-    status: "Development project",
-    link: "https://github.com/akp2praveen/Sivam-groups"
+    highlights: ["Customer registration, sign-in and role-based access", "Product, category and inventory administration", "Shopping cart, checkout and order management", "Product reviews, customer enquiries and shipment updates"],
+    status: "Independent project"
   },
   {
     number: "02",
     name: "Enterprise API Modernization",
     type: "Professional engineering experience",
-    description: "Enterprise application modernization work involving API migration, Java and Spring Boot upgrades, vulnerability remediation and integration validation. Details are intentionally generalized to protect employer and client confidentiality.",
+    description: "Enterprise application engineering focused on modernizing service integrations and maintaining reliable Java-based applications. Work includes migration from legacy SOAP services towards REST APIs, platform upgrades and application-quality improvements.",
     stack: ["Java", "Spring Boot", "REST", "SOAP", "Microservices", "MySQL", "Postman"],
-    highlights: ["SOAP-to-REST migration activities", "Java and Spring Boot version modernization", "Security and dependency remediation", "API and integration testing"],
-    status: "Professional experience",
-    link: "https://www.hcltech.com/"
+    highlights: ["SOAP-to-REST API migration and integration support", "Java 17 to Java 25 and Spring Boot framework upgrade activities", "Security vulnerability and code-quality remediation", "API validation and integration testing"],
+    status: "Professional experience"
   },
   {
     number: "03",
     name: "Time Series Analysis",
-    type: "Data analysis project",
-    description: "A forecasting project exploring time-series techniques for trend analysis and prediction.",
+    type: "Data analysis & forecasting",
+    description: "An analytical project exploring time-series data, identifying patterns and applying statistical forecasting approaches to understand trends and generate predictions.",
     stack: ["Python", "Time Series", "ARIMA", "SARIMAX"],
-    highlights: ["Time-series data exploration", "Forecasting model experimentation", "Model comparison and analysis"],
-    status: "Academic / learning project",
-    link: "https://github.com/akp2praveen/TimeSeriesAnalysis"
+    highlights: ["Time-series data exploration and preparation", "ARIMA and SARIMAX forecasting experiments", "Model comparison and result analysis"],
+    status: "Academic / learning project"
   }
 ];
 
 const experience = [
-  "Contribute to Java-based application development and maintenance in an enterprise environment.",
-  "Work on API modernization and migration activities involving SOAP and REST services.",
-  "Support Java and Spring Boot framework upgrades and compatibility improvements.",
-  "Address security vulnerabilities and code-quality findings.",
-  "Perform API validation and integration testing using tools such as Postman."
+  "Develop and maintain Java-based enterprise applications, contributing to reliable backend functionality.",
+  "Contribute to service modernization, including migration from legacy SOAP integrations towards REST-based APIs.",
+  "Work on Java and Spring Boot version upgrades, compatibility changes and application modernization.",
+  "Resolve security vulnerabilities and code-quality findings while following established engineering practices.",
+  "Validate APIs and support integration testing using tools such as Postman."
+];
+
+const learning = [
+  {
+    title: "Artificial Intelligence",
+    icon: <Brain size={23} />,
+    description: "Building foundational knowledge of AI concepts, generative AI capabilities and practical use cases. Currently strengthening understanding while preparing for the AWS AI Practitioner certification."
+  },
+  {
+    title: "AWS Cloud",
+    icon: <Cloud size={23} />,
+    description: "Learning core cloud concepts, AWS services, security, architecture and cloud value propositions, with a focus on understanding how to design and run scalable applications."
+  },
+  {
+    title: "React & Frontend Development",
+    icon: <Atom size={23} />,
+    description: "Continuously improving React and TypeScript skills by building responsive interfaces, reusable components, application state flows and API integrations."
+  }
 ];
 
 function App() {
@@ -67,7 +82,7 @@ function App() {
           {menuOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
         <nav className={menuOpen ? "nav-links open" : "nav-links"} aria-label="Main navigation">
-          {["About", "Skills", "Experience", "Projects", "Contact"].map((item) =>
+          {["About", "Skills", "Experience", "Projects", "Learning", "Contact"].map((item) =>
             <a key={item} href={`#${item.toLowerCase()}`} onClick={closeMenu}>{item}</a>
           )}
           <a className="nav-resume" href="/PRAVEEN%20K_resume_May.pdf" target="_blank" rel="noreferrer">Resume <ArrowUpRight size={15} /></a>
@@ -81,9 +96,9 @@ function App() {
             <p className="hero-greeting">Hello, I'm</p>
             <h1>Praveen <span>K.</span></h1>
             <h2>Building reliable software<br /><span className="gradient-text">from APIs to applications.</span></h2>
-            <p className="hero-description">Software Engineer focused on Java, Spring Boot, REST APIs and full-stack application development. I enjoy solving practical engineering problems and turning ideas into dependable software.</p>
+            <p className="hero-description">Software Engineer at HCLTech with hands-on experience in Java, Spring Boot, REST APIs and enterprise application modernization. I build backend services, work across system integrations and develop full-stack applications, with a strong interest in clean code, dependable systems and continuous learning.</p>
             <div className="hero-actions">
-              <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17} /></a>
+              <a className="button button-primary" href="#projects">View selected work <ArrowUpRight size={17} /></a>
               <a className="button button-quiet" href="/PRAVEEN%20K_resume_May.pdf" target="_blank" rel="noreferrer"><Download size={17} /> View resume</a>
             </div>
             <div className="social-links">
@@ -94,11 +109,10 @@ function App() {
           </div>
           <div className="hero-visual">
             <div className="portrait-frame"><img src="/pic_coat.jpg" alt="Portrait of Praveen K" /></div>
-            <div className="floating-card card-code"><Code2 size={17} /><span>Clean code</span></div>
+            <div className="floating-card card-code"><Code2 size={17} /><span>Java engineering</span></div>
             <div className="floating-card card-api"><Server size={17} /><span>API development</span></div>
             <div className="orbit orbit-one" /><div className="orbit orbit-two" />
           </div>
-          <a className="scroll-cue" href="#about"><ArrowDown size={15} /> SCROLL TO EXPLORE</a>
         </section>
 
         <section className="section-wrap section-block" id="about">
@@ -106,12 +120,12 @@ function App() {
           <div className="about-grid">
             <div className="about-photo"><img src="/about-img.jpg" alt="Praveen K" /></div>
             <div className="about-copy">
-              <p className="lead">I’m a software engineer who enjoys building backend services, integrating systems and creating useful web applications.</p>
-              <p>My professional work has exposed me to enterprise application maintenance, API modernization, framework upgrades and integration testing. Alongside that experience, I build independent projects to strengthen my end-to-end product development skills.</p>
-              <p>I graduated in Computer Science from Vels University and continue to learn across backend engineering, cloud technologies and modern frontend development.</p>
+              <p className="lead">I’m a Software Engineer focused on building backend services, modernizing APIs and developing practical web applications.</p>
+              <p>At HCLTech, I contribute to enterprise Java application development and maintenance, SOAP-to-REST migration activities, Java and Spring Boot upgrades, security remediation and API integration testing. This experience has helped me understand how to improve existing systems while maintaining reliability and quality.</p>
+              <p>Outside my professional role, I independently develop full-stack applications using React, TypeScript, Java, Spring Boot and MySQL. I hold a degree in Computer Science from Vels University and continue to expand my skills in cloud computing, AI and frontend engineering.</p>
               <div className="about-facts">
                 <div><MapPin size={17} /><span>Chennai, India</span></div>
-                <div><BriefcaseBusiness size={17} /><span>Software Engineer at HCLTech</span></div>
+                <div><BriefcaseBusiness size={17} /><span>Software Engineer · HCLTech</span></div>
               </div>
             </div>
           </div>
@@ -137,7 +151,7 @@ function App() {
               <div><span className="timeline-label">NOV 2024 — PRESENT</span><h3>Software Engineer</h3><p className="company">HCLTech · Chennai, India</p></div>
               <div className="company-mark">HCL<span>Tech</span></div>
             </div>
-            <p className="experience-intro">Working on enterprise software development and modernization, with a focus on Java technologies, APIs and application quality.</p>
+            <p className="experience-intro">Contributing to enterprise software development and modernization, with a focus on Java technologies, API integrations and application quality.</p>
             <ul className="check-list">{experience.map((item) => <li key={item}><Check size={16} />{item}</li>)}</ul>
             <p className="confidential-note">Project details are summarized at a high level to respect employer and client confidentiality.</p>
           </article>
@@ -153,17 +167,18 @@ function App() {
                 <p className="project-type">{project.type}</p><h3>{project.name}</h3><p className="project-description">{project.description}</p>
                 <div className="project-highlights">{project.highlights.map((item) => <span key={item}><Check size={14} />{item}</span>)}</div>
                 <div className="project-tags">{project.stack.map((item) => <span key={item}>{item}</span>)}</div>
-                <a className="project-link" href={project.link} target="_blank" rel="noreferrer">Explore project <ExternalLink size={16} /></a>
               </article>)}
             </div>
           </div>
         </section>
 
         <section className="section-wrap section-block" id="learning">
-          <SectionHeading label="CONTINUOUS LEARNING" title="Always building, always learning." />
-          <div className="learning-panel">
-            <div className="learning-icon"><Cloud size={25} /></div>
-            <div><h3>Cloud & AI fundamentals</h3><p>Continuing to strengthen my knowledge of AWS cloud concepts and practical AI technologies. Certifications will be listed here once completed.</p></div>
+          <SectionHeading label="CONTINUOUS LEARNING" title="Growing with every project." />
+          <div className="learning-grid">
+            {learning.map((item) => <article className="learning-panel" key={item.title}>
+              <div className="learning-icon">{item.icon}</div>
+              <div><h3>{item.title}</h3><p>{item.description}</p></div>
+            </article>)}
           </div>
         </section>
 

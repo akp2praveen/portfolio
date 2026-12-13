@@ -189,7 +189,6 @@ function App() {
             <a className="button button-primary" href="mailto:akp2praveen@gmail.com">Get in touch <Mail size={17} /></a>
             <a className="button button-outline" href="https://www.linkedin.com/in/praveen-k-7049321a9/" target="_blank" rel="noreferrer">Connect on LinkedIn <ArrowUpRight size={17} /></a>
           </div>
-          <div className="contact-social"><a href="https://github.com/akp2praveen" target="_blank" rel="noreferrer"><Github size={17} /> GitHub</a><a href="https://www.linkedin.com/in/praveen-k-7049321a9/" target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn</a><a href="mailto:akp2praveen@gmail.com"><Mail size={17} /> Email</a></div>
         </section>
       </main>
 

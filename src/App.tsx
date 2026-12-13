@@ -185,7 +185,7 @@ function App() {
           <SectionHeading label="LET'S CONNECT" title="Have a project or opportunity?" />
           <p className="contact-intro">I'm interested in connecting with engineering teams, discussing software projects and exploring opportunities to build meaningful products.</p>
           <div className="contact-actions">
-            <a className="button button-primary" href="mailto:akp2praveen@gmail.com">Get in touch <Mail size={17} /></a>
+            <a className="button button-primary" href="mailto:praveen.softcareer@gmail.com">Get in touch <Mail size={17} /></a>
             <a className="button button-outline" href="https://www.linkedin.com/in/praveen-k-7049321a9/" target="_blank" rel="noreferrer">Connect on LinkedIn <ArrowUpRight size={17} /></a>
           </div>
         </section>

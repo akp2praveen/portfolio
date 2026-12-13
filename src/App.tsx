@@ -85,7 +85,7 @@ function App() {
           {["About", "Skills", "Experience", "Projects", "Learning", "Contact"].map((item) =>
             <a key={item} href={`#${item.toLowerCase()}`} onClick={closeMenu}>{item}</a>
           )}
-          <a className="nav-resume" href="/PRAVEEN%20K_resume_May.pdf" target="_blank" rel="noreferrer">Resume <ArrowUpRight size={15} /></a>
+          <a className="nav-resume" href="/PRAVEEN%20K_resume.pdf" target="_blank" rel="noreferrer">Resume <ArrowUpRight size={15} /></a>
         </nav>
       </header>
 
@@ -99,7 +99,7 @@ function App() {
             <p className="hero-description">Software Engineer at HCLTech with hands-on experience in Java, Spring Boot, REST APIs and enterprise application modernization. I build backend services, work across system integrations and develop full-stack applications, with a strong interest in clean code, dependable systems and continuous learning.</p>
             <div className="hero-actions">
               <a className="button button-primary" href="#projects">View selected work <ArrowUpRight size={17} /></a>
-              <a className="button button-quiet" href="/PRAVEEN%20K_resume_May.pdf" target="_blank" rel="noreferrer"><Download size={17} /> View resume</a>
+              <a className="button button-quiet" href="/PRAVEEN%20K_resume.pdf" target="_blank" rel="noreferrer"><Download size={17} /> View resume</a>
             </div>
             <div className="social-links">
               <a href="https://github.com/akp2praveen" target="_blank" rel="noreferrer" aria-label="GitHub"><Github /></a>

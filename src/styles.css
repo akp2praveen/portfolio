@@ -61,9 +61,8 @@ button { font: inherit; }
 .section-heading { margin-bottom:45px; }
 .section-heading>p { margin:0 0 13px; }
 .section-heading h2 { margin:0; font:600 clamp(2rem,4vw,3.15rem)/1.2 "Space Grotesk",sans-serif; letter-spacing:-.05em; }
-.about-grid { display:grid; grid-template-columns:.7fr 1.3fr; gap:65px; align-items:center; }
-.about-photo { height:390px; max-width:330px; overflow:hidden; border-radius:16px; border:1px solid var(--line); background:var(--panel); }
-.about-photo img { width:100%;height:100%;object-fit:cover; }
+.about-grid { display:grid; grid-template-columns:minmax(0,1fr); gap:0; align-items:start; max-width:1050px; }
+.about-copy { width:100%; }
 .about-copy .lead { color:#e2eafa; font-size:1.25rem; line-height:1.6; }
 .about-facts { display:flex; flex-wrap:wrap; gap:22px; margin-top:25px; }
 .about-facts div { display:flex; align-items:center; gap:9px; color:#c4d2e6; font-size:.88rem; }
@@ -138,8 +137,6 @@ button { font: inherit; }
   .orbit-one { width:330px;height:330px; }.orbit-two { width:390px;height:390px; }
   .card-code { left:2%;top:14%; }.card-api { right:1%;bottom:13%; }
   .section-block { padding-top:78px;padding-bottom:78px; }
-  .about-grid { grid-template-columns:1fr; }
-  .about-photo { height:330px;width:100%;max-width:300px; }
   .skills-grid,.projects-grid,.learning-grid { grid-template-columns:1fr; }
   .project-card { min-height:unset; }
   .experience-card { padding:25px 22px; }
